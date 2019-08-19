@@ -10,7 +10,9 @@ Last but not least I would like to thank my family, seniors/friends who have mot
 ***
 ## Project Details
 **Student:** Sharad Shukla
+
 **Organization:** The Linux Foundation
+
 **Mentors:**
 * Smith Kennedy
 * Ira McDonald
