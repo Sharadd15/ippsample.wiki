@@ -37,7 +37,7 @@ The 3 sub-projects were based on updating the test files for the following topic
 
 1. pwg5100.3 | IPP Production Printing Extensions v2.0
 2. pwg5100.5 | IPP Document Object v1.1 Tests
-3. pwg5100.7 | IPP Job Extensions v2.0 Tests #178
+3. pwg5100.7 | IPP Job Extensions v2.0 Tests 
 
 ***
 ## Writing Ipptool Scripts
@@ -45,10 +45,23 @@ I proceeded with the different sub-projects which involved writing the ipptool s
 
 Details about each sub-projects and a link to the documentations used have been given below.
 ### Updating pwg5100.3 | IPP Production Printing Extensions v2.0
-A test file pwg5100.3 already existed, my task was to update the file with the latest documentation. The various additions and changes were made:
-1. Added all the new Printer Description Attributes
-2. Added Test for Job Template Attributes
+A test file pwg5100.3.test already existed, my task was to update the file with the latest documentation. The following additions and changes were made:
+1. Added test for all the new Printer Description Attributes
+2. Added test for Job Template Attributes
 3. Added EXPECT !name for Obsolete Attributes
+
+The Documentation for [IPP Production Printing Extensions v2.0](https://ftp.pwg.org/pub/pwg/ipp/wd/wd-ippppx20-20190626.pdf)
+
+### Updating pwg5100.5 | IPP Document Object v1.1 Tests
+A test file pwg5100.5.test already existed, my task was to update the file with the latest documentation. The following additions and changes were made:
+1. Added test for all the new Operations
+2. Added test for all the new Document Description Attributes
+3. Added test for all the new Document Status Attributes
+4. Added test for all the new Printer Description Attributes
+5. Added test for all the new Operations Attributes
+6. Added additional semantics for existing Operations
+
+The Documentation for [IPP Document Object v1.1 Tests](https://ftp.pwg.org/pub/pwg/candidates/cs-ippdocobject11-20190521-5100.5.pdf)
 
 
 
