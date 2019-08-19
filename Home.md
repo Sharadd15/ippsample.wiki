@@ -63,5 +63,24 @@ A test file pwg5100.5.test already existed, my task was to update the file with 
 
 The Documentation for [IPP Document Object v1.1 Tests](https://ftp.pwg.org/pub/pwg/candidates/cs-ippdocobject11-20190521-5100.5.pdf)
 
+### pwg5100.7 | IPP Job Extensions v2.0 Tests 
+A test file pwg5100.7.test already existed, my task was to update the file with the latest documentation. The following additions and changes were made:
+1. Added test for all the new Operations
+2. Added test for all the new Operation Attributes
+3. Added test for all the new Document and Job Status Attributes
+4. Added test for all the new Document and Job Template Attributes
+5. Added test for all the new Job Templates Attributes
+6. Added test for all the new Printer Description Attributes
+7. Added additional semantics for the existing operations
+8. Added EXPECT !name for the Obsolete Attributes
+
+***
+
+## Conclusion
+
+
+The above-mentioned tasks had been completed in the given time frame. The project was a great learning experience and was a great way to contribute to the open-source community. I feel I have realized all my expectations that I had from the project when I started and thanks to all those who have helped me in the same.
+
+
 
 
