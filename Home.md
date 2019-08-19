@@ -27,6 +27,7 @@ The student's task is to develop additional ipptool test scripts for IPP errata 
 
 ***
 
+
 ## Work Done In Project
 As planned at the beginning of the project I’ve worked on writing various ipptool scripts that include tests for various ipp extensions, services, etc. The objective has been to cover as many operations and attributes required by the IPP Everywhere standard.
 
