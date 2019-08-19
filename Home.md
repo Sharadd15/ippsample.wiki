@@ -74,6 +74,8 @@ A test file pwg5100.7.test already existed, my task was to update the file with 
 7. Added additional semantics for the existing operations
 8. Added EXPECT !name for the Obsolete Attributes
 
+The Documentation for [pwg5100.7 | IPP Job Extensions v2.0 Tests ](https://ftp.pwg.org/pub/pwg/ipp/wd/wd-ippjobext20-20190524.pdf)
+
 ***
 
 ## Conclusion
