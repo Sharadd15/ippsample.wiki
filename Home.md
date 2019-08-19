@@ -44,7 +44,7 @@ The 3 sub-projects were based on updating the test files for the following topic
 I proceeded with the different sub-projects which involved writing the ipptool scripts. For each sub-project, there was a document describing the various attributes and operations that were to be tested.
 
 Details about each sub-projects and a link to the documentations used have been given below.
-### * Updating pwg5100.3 | IPP Production Printing Extensions v2.0
+### Updating pwg5100.3 | IPP Production Printing Extensions v2.0
 A test file pwg5100.3.test already existed, my task was to update the file with the latest documentation. The following additions and changes were made:
 1. Added test for all the new Printer Description Attributes
 2. Added test for Job Template Attributes
@@ -52,7 +52,7 @@ A test file pwg5100.3.test already existed, my task was to update the file with 
 
 The Documentation for [IPP Production Printing Extensions v2.0](https://ftp.pwg.org/pub/pwg/ipp/wd/wd-ippppx20-20190626.pdf)
 
-### * Updating pwg5100.5 | IPP Document Object v1.1 Tests
+### Updating pwg5100.5 | IPP Document Object v1.1 Tests
 A test file pwg5100.5.test already existed, my task was to update the file with the latest documentation. The following additions and changes were made:
 1. Added test for all the new Operations
 2. Added test for all the new Document Description Attributes
