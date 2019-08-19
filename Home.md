@@ -17,3 +17,10 @@ Last but not least I would like to thank my family, seniors/friends who have mot
 * Smith Kennedy
 * Ira McDonald
 * Danny Brennan
+
+***
+## Project Abstract
+### Introduction
+ipptool is a command-line tool for issuing IPP requests and receiving printer's/server's responses. ipptool is maintained as free software in the ippsample collection from the IEEE-ISTO Printer Working Group (PWG). ipptool is used for development and debugging of IPP-related software and for PWG self-certification for IPP Everywhere printers for driverless printing.
+### Student's Task
+The student's task is to develop additional ipptool test scripts for IPP errata including IPP Document Object v1.1, IPP Job Extensions v1.1, and IPP 3D Printing Extensions v1.1.
