@@ -40,7 +40,7 @@ The 3 sub-projects were based on updating the test files for the following topic
 3. pwg5100.7 | IPP Job Extensions v2.0 Tests #178
 
 ***
-##Writing Ipptool Scripts
+## Writing Ipptool Scripts
 I proceeded with the different sub-projects which involved writing the ipptool scripts. For each sub-project, there was a document describing the various attributes and operations that were to be tested.
 
 Details about each sub-projects and a link to the documentations used have been given below.
