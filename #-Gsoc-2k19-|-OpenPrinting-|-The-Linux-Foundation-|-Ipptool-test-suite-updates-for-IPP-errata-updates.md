@@ -1,5 +1,3 @@
-# Gsoc 2k19 | OpenPrinting | The Linux Foundation | Ipptool test suite updates for IPP errata updates 
-***
 ## Acknowledgements
 I would like to express my deepest appreciation to all those who provided me the possibility to take part and complete the project.  A special gratitude I give to my mentors, whose contribution to stimulating suggestions and encouragement,  helped me to coordinate my project. 
 
